@@ -6,14 +6,6 @@
 
 An enterprise-grade, cinematic climate intelligence command centre engineered for municipal climate resilience, high-resolution 3D hydrodynamic flood modeling, planetary vector flow dynamics, and compound disaster mitigation.
 
-[![React](https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Three.js](https://img.shields.io/badge/Three.js-0.174-000000?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
-[![MapLibre GL](https://img.shields.io/badge/MapLibre_GL-5.1-396B9C?style=for-the-badge&logo=maplibre&logoColor=white)](https://maplibre.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Vite](https://img.shields.io/badge/Vite-6.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-
 [Features](#-breakthrough-features) • [Architecture](#-architecture--system-design) • [Keyboard Shortcuts](#-keyboard-shortcuts) • [Quick Start](#-quick-start) • [Provenance](#-data-provenance--scientific-provenance)
 
 </div>
